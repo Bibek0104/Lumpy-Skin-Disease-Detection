@@ -301,26 +301,3 @@ The notebook contains the implementation of dataset preprocessing, model develop
 
 ---
 
-## Citation
-
-If you use this project in your research, please cite the associated research paper once it is published.
-
-**Project Repository:**
-
-https://github.com/Bibek0104/Lumpy-Skin-Disease-Detection
-
----
-
-## Authors
-
-**Project:** An Attention-Enhanced Hybrid CNN-Transformer Framework for Automated Detection of Lumpy Skin Disease in Cattle.
-
-**Repository:** [Bibek0104/Lumpy-Skin-Disease-Detection](https://github.com/Bibek0104/Lumpy-Skin-Disease-Detection)
-
----
-
-## Acknowledgment
-
-The authors acknowledge the contributors of the publicly available datasets hosted on Kaggle, Mendeley Data, and Zenodo.
-
-We also acknowledge the open-source communities behind PyTorch, Torchvision, Scikit-learn, and other libraries used in this research.
