@@ -31,7 +31,7 @@ The project uses publicly available images collected from three sources:
 
 1. **Zenodo:** [Lumpy Skin Disease Dataset](https://zenodo.org/records/11003967)
 2. **Mendeley Data:** [Lumpy Skin Images Dataset](https://doi.org/10.17632/w36hpf86j2.1)
-3. **Kaggle:**[Cattle image datasets containing healthy, Lumpy Skin Disease](https://www.kaggle.com/datasets/warcoder/lumpy-skin-images-dataset),
+3. **Kaggle:**[Cattle image datasets containing healthy and Lumpy Skin Disease](https://www.kaggle.com/datasets/warcoder/lumpy-skin-images-dataset);
 [Foot-and-Mouth Disease categories](https://www.kaggle.com/datasets/devang03mgr/cattle-diseases-datasets).
 
 ### Dataset Preprocessing
